@@ -15,8 +15,8 @@ Edge-IIoTset veri seti üzerinde, istemci verilerinin **non-IID** (Dirichlet) da
 ## Kurulum
 
 ```bash
-git clone <depo-adresi>
-cd yzl405-fl-ids
+git clone https://github.com/haticesumeyyeyilmazz/ML_FL_IDS.git
+cd ML_FL_IDS
 pip install -r requirements.txt
 ```
 
