@@ -1,0 +1,8 @@
+,,acc,acc,macro_f1,macro_f1,rounds_to_target,rounds_to_target,comm_mb,comm_mb
+,,mean,std,mean,std,mean,std,mean,std
+setting,method,,,,,,,,
+-,centralized,0.896,0.0013,0.6337,0.0126,,,,
+IID,fedbal,0.8613,0.0007,0.5981,0.0183,25.6667,1.5275,15.6536,0.9316
+alpha=0.1,fedbal,0.8807,0.0056,0.5207,0.0274,,,,
+alpha=0.5,fedbal,0.8846,0.0034,0.566,0.0471,,,,
+alpha=1.0,fedbal,0.8767,0.0093,0.5994,0.0153,27.0,3.0,16.4668,1.8296
